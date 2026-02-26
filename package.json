@@ -1,11 +1,11 @@
 {
-  "name": "qwen-mcp-tool",
+  "name": "@iflow-mcp/jeffery9-qwen-mcp-tool",
   "version": "0.0.1",
   "description": "MCP server for Qwen CLI integration",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "qwen-mcp": "dist/index.js"
+    "iflow-mcp-jeffery9-qwen-mcp-tool": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
